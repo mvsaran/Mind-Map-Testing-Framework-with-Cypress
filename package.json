@@ -1,0 +1,20 @@
+{
+  "name": "mindmaptesting",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Saran Kumar",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+  "cypress:open": "cypress open",
+  "cypress:run:smoke": "cypress run --spec \"cypress/e2e/smoke/**\"",
+  "cypress:run:regression": "cypress run --spec \"cypress/e2e/regression/**\"",
+  "cypress:run:exploratory": "cypress run --spec \"cypress/e2e/exploratory/**\"",
+  "cypress:run:all": "cypress run --spec \"cypress/e2e/**/*.cy.js\"",
+  "test": "npm run cypress:run:smoke"
+},
+  "dependencies": {
+    "cypress": "^15.6.0"
+  }
+}
