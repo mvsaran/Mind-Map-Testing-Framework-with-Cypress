@@ -145,9 +145,10 @@ MINDMAPTESTING/
 
 ## 🗺️ Visual Mind Map Structure
 
-![SauceDemo Mind Map](cypress/docs/SauceDemo_MindMap.png)
+<img width="1137" height="732" alt="image" src="https://github.com/user-attachments/assets/27e38596-767a-4dcd-b44d-3874c959c725" />
 
-### 📊 Mind Map Overview
+
+
 
 ### 📊 Mind Map Overview
 
